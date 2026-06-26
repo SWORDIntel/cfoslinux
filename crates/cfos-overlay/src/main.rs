@@ -28,7 +28,7 @@ fn main() -> Result<()> {
 
     let screen = &connection.setup().roots[screen_num];
     let x = screen.width_in_pixels as i16 - WIDTH as i16 - MARGIN;
-    let y = screen.height_in_pixels as i16 - HEIGHT as i16 - MARGIN;
+    let y = screen.height_in_pixels as i16 - (HEIGHT as i16 * 2) - MARGIN;
 
     let window = connection.generate_id()?;
     let gc = connection.generate_id()?;
