@@ -1,0 +1,16 @@
+position = "bottom-right"
+update_interval_ms = 250
+smoothing_window_ms = 1000
+click_through = true
+opacity = 0.86
+font_size = 12
+units = "bytes"
+interface = "auto"
+
+[skin]
+name = "classic-blue"
+background = "#061c3d"
+border = "#2f7ed8"
+text = "#e8f3ff"
+rx = "#4dd2ff"
+tx = "#ffd166"

@@ -1,0 +1,25 @@
+[workspace]
+members = [
+    "crates/cfos-core",
+    "crates/cfos-collector",
+    "crates/cfos-overlay",
+]
+exclude = [
+    "crates/cfos-ebpf",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/SWORDIntel/cfoslinux"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "1"
+aya = "0.13.1"
+cfos-core = { path = "crates/cfos-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+x11rb = { version = "0.13", features = ["shape"] }
