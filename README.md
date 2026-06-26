@@ -58,4 +58,4 @@ object and the privileges required to attach `tc` classifiers. See
 ## Naming
 
 This is an independent project and is not affiliated with cFosSpeed. See
-`LICENSE` for the MIT license and naming note.
+`LICENSE` for the MIT license and naming note if you own cfosspeed and take issue
