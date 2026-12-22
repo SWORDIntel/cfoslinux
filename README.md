@@ -57,5 +57,6 @@ object and the privileges required to attach `tc` classifiers. See
 
 ## Naming
 
-This is an independent project and is not affiliated with cFosSpeed. See
-`LICENSE` for the MIT license and naming note if you own cfosspeed and take issue
+This is an independent project and is not affiliated with cFosSpeed.
+
+SWORD-owned original source in this distribution is provided under the [SWORD Restricted Source Licence v1.2 (SRSL-1.2)](LICENSE). Valid licence grants for previously distributed copies remain unchanged. Third-party components retain their respective licences.
